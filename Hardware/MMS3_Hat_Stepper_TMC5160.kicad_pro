@@ -685,8 +685,7 @@
         "PWR"
       ],
       "VIN_CHAINBUS": [
-        "50V",
-        "PWR"
+        "50V"
       ]
     },
     "netclass_patterns": [
@@ -1238,7 +1237,7 @@
         "uuid": "6596548a-44e0-46d8-8624-fd71cf4a3e17"
       }
     ],
-    "used_designators": "#FLG401-402,#FLG601-602,#PWR109-110,#PWR301-317,#PWR401-403,#PWR505,#PWR601-616,#PWR701-704,C301,C601-618,CN101,CN401,CN601,D101,D301,D401-402,D601-604,J301,J601-602,Q601-610,R101-102,R301-313,R401-402,R601-622,U102,U301-302,U401-402,U601-603",
+    "used_designators": "#FLG401-402,#FLG601-602,#PWR109-110,#PWR301-317,#PWR401-403,#PWR505,#PWR601-635,#PWR701-716,#PWR801-828,C301,C601-627,CN101,CN401,CN601,D101,D301,D401-402,D601-604,D701-703,J301,J601-602,J701,J801,Q601-612,R101-117,R301-313,R401-402,R601-623,R701-716,R801-809,TP701-707,U102,U301-302,U401-402,U601-604,U801",
     "variants": []
   },
   "sheets": [
@@ -1247,20 +1246,8 @@
       "MMS3_Hat_Stepper_TMC5160"
     ],
     [
-      "fdb595ff-e94b-4e80-8fe7-e7d367588ab2",
-      "Interboard_connector"
-    ],
-    [
-      "ec6d73af-72b0-4068-85fb-cca3c5143749",
-      "Bus_switch"
-    ],
-    [
       "f11c3b61-ae6a-4858-9d37-bbf426f44fb0",
       "Power Connector"
-    ],
-    [
-      "56050d79-5900-47d6-893d-3da0e8bf5810",
-      "ID EEPROM"
     ],
     [
       "d284f2dd-42e5-44a6-a666-181032538480",
@@ -1269,6 +1256,10 @@
     [
       "1d82da7f-4f6b-4f08-8609-80dacdfa2ceb",
       "User Area"
+    ],
+    [
+      "3062e7ce-0cc4-461e-86fb-29d7a3735ab6",
+      "Altmode Connector"
     ]
   ],
   "text_variables": {
